@@ -16,9 +16,7 @@ https://learndigital.withgoogle.com/digitalgarage/
 | :seven:| **Promote a business with online advertising** | 5 | Included in "Fundamentals of digital marketing" |
 | :eight:| **Understand customers needs and online behaviours**| 3 | Included in "Fundamentals of digital marketing" |
 | :nine:| **How to enhance and protect your online campaign** | 12 | |
-<table>
-  <tr>
-    <td valign="center" width="49%"><img src="https://github.com/Ruslan-Shevyrev/Ruslan-Shevyrev/blob/main/logoRS/logo_mini.gif" title="logo"></td>
-    <td valign="center" width="49%"><img src="https://github.com/Ruslan-Shevyrev/Ruslan-Shevyrev/blob/main/logoRS/logoRS_FULL.png" title="RuslanShevyrev"></td>
-  </tr>
-</table>
+
+## Author
+
+<a href="https://github.com/Ruslan-Shevyrev"><img src="https://github.com/Ruslan-Shevyrev/ruslan-shevyrev/blob/main/logo/ruslan-shevyrev-logo-signature-transparent.svg" width="260" alt="Ruslan Shevyrev on GitHub"></a>
